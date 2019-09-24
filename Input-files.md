@@ -13,15 +13,15 @@ on the parameters specified.
 
     4. After the process is done, the lower panel will contain all the discovered CSBs. 
 
-2. **Importing gene orthology group information**:  
+2. **Importing [gene orthology group information](#cog_info)**:  
 Load it by choosing `File->Import->Orthology Information file`. This information will be displayed on the lower right 
  panel.
 
-3.  **Importing taxonomy information**: 
+3.  **Importing [taxonomy information](#in_taxa)**: 
 Load it by choosing `File->Import->Taxonomy file`. This information will be displayed on the upper 
  panel after choosing a specific CSB.
 
-4. **CSB patterns file**
+4. **CSB [patterns file](#in_patterns)**
 If this file is provided, CSBs are no longer extracted from the input sequences. 
 This file should contain specific CSB patterns which the user is interested to find in the input sequences.
 
@@ -144,7 +144,7 @@ COG0319;ssRNA-specific RNase YbeY, 16S rRNA maturation enzyme;J;Translation, rib
 COG0320;Lipoate synthase;H;Coenzyme transport and metabolism;LipA;
 ...
 ```
-### <a name='in_patterns'> Taxonomy file </a>
+### <a name='in_taxa'> Taxonomy file </a>
 This file contains the taxonomic information of the input genomes.
 
 This file should use the following format:
