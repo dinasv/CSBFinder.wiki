@@ -1,6 +1,6 @@
 # How to import different files
 
-1. **Importing a file containing the input genomes**:
+1. **Importing a file containing the [input genomes](#input_dataset)**:
     1. Choose `File->Import->Genomes File`. If your dataset is large, this
 make take a few minutes.
     > [Sample input files](#sample) are provided in the input directory in the installation folder
@@ -20,6 +20,15 @@ Load it by choosing `File->Import->Orthology Information file`. This information
 3.  **Importing taxonomy information**: 
 Load it by choosing `File->Import->Taxonomy file`. This information will be displayed on the upper 
  panel after choosing a specific CSB.
+
+4. **CSB patterns file**
+If this file is provided, CSBs are no longer extracted from the input sequences. 
+This file should contain specific CSB patterns which the user is interested to find in the input sequences.
+
+- This is an optional input text file
+- The path to this file should be provided using the:
+    - User Interface: In the dialog opened after clicking on the "Run" button
+    - Command Line: "--patterns" or "-p" option
 
 <a name='input'>Input file formats</a>
 --------------
