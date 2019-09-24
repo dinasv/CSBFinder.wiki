@@ -30,6 +30,21 @@ This file should contain specific CSB patterns which the user is interested to f
     - User Interface: In the dialog opened after clicking on the "Run" button
     - Command Line: "--patterns" or "-p" option
 
+<a name='sample'>Sample input files</a>   
+--------------------------------------
+Sample input files are located in the input directory of the installation folder.
+You can also download the following zip file:
+> [Sample_input_files.zip](https://github.com/dinasv/CSBFinder/raw/master/input/Sample_input_files.zip)
+
+The above zip file contains three files, located inside a folder named 'input':
+- plasmid_genomes.fasta   
+    _Plasmid dataset_ - 471 prokaryotic genomes with at least one plasmid, chromosomes were removed.
+- chromosomal_genomes.fasta    
+    _Chromosomal dataset_ - 1,485 prokaryotic genomes with at least one chromosome, plasmids were removed.
+    > Important: this is a huge dataset. See instructions below, how to run CSBFinder with a large dataset
+- cog_info.txt   
+    Functional information of gene orthology groups
+
 <a name='input'>Input file formats</a>
 --------------
 
