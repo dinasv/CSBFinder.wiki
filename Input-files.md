@@ -1,3 +1,5 @@
+# How to import different files
+
 1. **Importing a file containing the input genomes**:
     1. Choose `File->Import->Genomes File`. If your dataset is large, this
 make take a few minutes.
@@ -19,10 +21,10 @@ Load it by choosing `File->Import->Orthology Information file`. This information
 Load it by choosing `File->Import->Taxonomy file`. This information will be displayed on the upper 
  panel after choosing a specific CSB.
 
-<a name='input'>Input files formats</a>
+<a name='input'>Input file formats</a>
 --------------
 
-### <a name='input_dataset'> Input file containing input genome sequences </a>
+### <a name='input_dataset'> Genomes File </a>
 
 A text/fasta file containing all input genomes modeled as strings, where each character is an orthology group ID 
 (for example, COG ID) that has been assigned to a corresponding gene 
@@ -103,7 +105,7 @@ available genomes
 4. The paper ["New Tools in Orthology Analysis: A Brief Review of Promising Perspectives" by Bruno T. L. Nichio et. al.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5674930/)
 reviews several current tools for gene orthology detection
 
-### <a name='cog_info'>Input file with functional information of gene orthology group IDs </a>
+### <a name='cog_info'>Orthology Information File </a>
 - This is an optional input file
 - The path to this file is provided in:
     - User Interface: `File->Import->Orthology Information file`
@@ -123,7 +125,7 @@ You can also use a custom file of your own. See instructions below.
 
 This file should use the following format:
 ```
-COGID;COG description;[COG functional categries seperated by a comma (e.g. "E,H"); COG functional categry description 1; COG functional categry description 2;...;geneID] 
+COGID;COG description;[COG functional categries seperated by a comma (e.g. "E,H"); COG functional category description 1; COG functional category description 2;...;geneID] 
 ```
 >The text inside the brackets [] is optional
 #### Example
@@ -133,13 +135,31 @@ COG0319;ssRNA-specific RNase YbeY, 16S rRNA maturation enzyme;J;Translation, rib
 COG0320;Lipoate synthase;H;Coenzyme transport and metabolism;LipA;
 ...
 ```
-### <a name='in_patterns'>Input file containing CSB patterns </a>
+### <a name='in_patterns'> Taxonomy file </a>
+This file contains the taxonomic information of the input genomes.
+
+This file should use the following format:
+```
+A header
+genome name identical to the name in the input genomes file,kingdom,phylum,class,genus,species
+```
+> An unknown classification should be indicated using a hyphen "-"
+#### Example
+```
+genome,kingdom,phylum,class,genus,species
+Acaryochloris_marina_MBIC11017_uid58167,Bacteria,Cyanobacteria,-,Acaryochloris,Acaryochloris_marina
+Acetobacter_pasteurianus_IFO_3283_01_uid59279,Bacteria,Proteobacteria,Alphaproteobacteria,Acetobacter,Acetobacter_pasteurianus
+Acetohalobium_arabaticum_DSM_5501_uid51423,Bacteria,Firmicutes,Clostridia,Acetohalobium,Acetohalobium_arabaticum
+...
+```
+
+### <a name='in_patterns'> CSB patterns file </a>
 If this file is provided, CSBs are no longer extracted from the input sequences. 
-This file shohuld contain specific CSB patterns which the user is interested to find in the input sequences.
+This file should contain specific CSB patterns which the user is interested to find in the input sequences.
 
 - This is an optional input text file
 - The path to this file is provided in:
-    - User Interface: In the progressBar opened after clicking on the "Run" button
+    - User Interface: In the dialog opened after clicking on the "Run" button
     - Command Line: "--patterns" or "-p" option
 
 This file should use the following format:
