@@ -17,11 +17,11 @@ on the parameters specified.
 Load it by choosing `File->Import->Orthology Information file`. This information will be displayed on the lower right 
  panel.
 
-3.  **Importing [taxonomy information](#in_taxa)**: 
+3.  **Importing [taxonomy information](#in_taxa)**:   
 Load it by choosing `File->Import->Taxonomy file`. This information will be displayed on the upper 
  panel after choosing a specific CSB.
 
-4. **CSB [patterns file](#in_patterns)**
+4. **CSB [patterns file](#in_patterns)**:  
 If this file is provided, CSBs are no longer extracted from the input sequences. 
 This file should contain specific CSB patterns which the user is interested to find in the input sequences.
 
